@@ -19,6 +19,13 @@ public class AuthController {
     private UtilisateurService utilisateurService;
 
     // =========================
+    // PAGE D'ACCUEIL
+    // =========================
+    @GetMapping("/")
+    public String accueil() {
+        return "redirect:/login";
+    }
+
     // PAGE DE LOGIN
     // =========================
     @GetMapping("/login")
