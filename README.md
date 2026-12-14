@@ -52,6 +52,10 @@ EventHallManager est une application web permettant de gérer les salles d'évé
 mvn spring-boot:run
 ```
 
+## Exécution avec Docker
+
+Le `Dockerfile` à la racine du dépôt construit l'application à partir de `Code source/`. Pour un hébergeur Docker, conserver la racine du dépôt comme contexte de build. En local, depuis `Code source`, lancer `docker compose up --build` ; l'application est disponible sur le port `8081` et PostgreSQL sur le port hôte `5435`.
+
 ## Accès à l'application
 
 Une fois l'application démarrée, ouvrir dans le navigateur :
